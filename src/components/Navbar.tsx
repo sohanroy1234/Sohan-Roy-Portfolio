@@ -48,7 +48,7 @@ export default function Navbar({ theme, onToggle }: { theme: string; onToggle: (
           aria-label="Back to top"
           className="grid h-10 w-10 place-items-center rounded-full bg-brand font-display text-base font-bold text-onbrand transition-transform duration-300 hover:rotate-[-8deg] hover:scale-105"
         >
-          SM
+          SR
         </a>
 
         <ul className="hidden items-center md:flex" onMouseLeave={() => setHover(null)}>

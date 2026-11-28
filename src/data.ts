@@ -95,4 +95,4 @@ export const certifications = [
   { title: 'Introduction to Generative AI', issuer: 'Google Cloud Skills', note: 'Learning badge', color: '#4285f4' },
 ]
 export const hackathons = ['atomQUEST 2026 — Team AquaOracle', 'Tata Elxsi TELIPORT Season 4 — Team Nexora']
-export const ringWords = ['C++', 'Ollama', 'Vector Search', 'PCAP', 'TCP/IP', 'Docker', 'Jenkins', 'Kubernetes']
+export const ringWords = ['C++', 'Ollama', 'Vector Search', 'PCAP', 'TCP/IP', 'Docker', 'Jenkins']
